@@ -38,3 +38,9 @@ app.include_router(user.router)
 def health_check():
     return {"status": "ok"}
 
+@app.get("/")
+def root():
+    from fastapi.responses import RedirectResponse
+    return RedirectResponse(url="/docs")
+
+
