@@ -10,6 +10,17 @@ This document is divided into four main sections:
 
 ---
 
+## 📌 Live Demo & Deployment Links
+
+- 🌐 **Frontend Application (Netlify)**: [https://sudeepreddysduolingoclone.netlify.app/](https://sudeepreddysduolingoclone.netlify.app/)
+- ⚙️ **Backend REST API (Render)**: [https://duolingo-web-clone-backend.onrender.com](https://duolingo-web-clone-backend.onrender.com)
+- 📖 **Interactive OpenAPI Specs (Swagger UI)**: [https://duolingo-web-clone-backend.onrender.com/docs](https://duolingo-web-clone-backend.onrender.com/docs)
+- 📚 **ReDoc API Documentation**: [https://duolingo-web-clone-backend.onrender.com/redoc](https://duolingo-web-clone-backend.onrender.com/redoc)
+- 🔐 **Default Learner Account**: Username/Email: `learner` or `learner@example.com` | Password: `password`
+
+---
+
+
 ## 1. 🚀 Setup Instructions
 
 This section provides simple, step-by-step instructions to get the application running on your computer from scratch.
