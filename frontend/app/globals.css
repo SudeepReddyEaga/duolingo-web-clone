@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --duo-bg: #131f24;
+  --duo-card: #182730;
+  --duo-card-hover: #202f36;
+  --duo-border: #37464f;
+  --duo-green: #58cc02;
+  --duo-green-dark: #46a302;
+  --duo-blue: #1cb0f6;
+  --duo-blue-dark: #1899d6;
+  --duo-text: #ffffff;
+  --duo-text-muted: #8097a2;
+}
+
+body {
+  background-color: var(--duo-bg);
+  color: var(--duo-text);
+  font-family: 'Nunito', 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom 3D Duolingo Buttons */
+.btn-3d-green {
+  background-color: #58cc02;
+  border-bottom: 4px solid #46a302;
+  color: white;
+}
+.btn-3d-green:active {
+  border-bottom: 0px solid transparent;
+  transform: translateY(4px);
+}
+
+.btn-3d-blue {
+  background-color: #1cb0f6;
+  border-bottom: 4px solid #1899d6;
+  color: white;
+}
+.btn-3d-blue:active {
+  border-bottom: 0px solid transparent;
+  transform: translateY(4px);
+}
+
+.btn-3d-gray {
+  background-color: #37464f;
+  border-bottom: 4px solid #2b3840;
+  color: #8097a2;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #131f24;
+}
+::-webkit-scrollbar-thumb {
+  background: #37464f;
+  border-radius: 4px;
+}

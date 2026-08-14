@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+pytest
+passlib[argon2]
+python-multipart
+argon2-cffi
